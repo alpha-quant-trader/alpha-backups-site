@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>alpha-backups</title>
+<style>
+  body { margin: 0; background: #faf8f3; color: #1f2933; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 64px auto; padding: 0 24px; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p.lead { color: #52606d; margin-top: 0; }
+  section { background: #fff; border: 1px solid #e4e0d6; border-radius: 10px; padding: 20px 24px; margin: 20px 0; }
+  h2 { font-size: 17px; margin: 0 0 8px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  a { color: #1d4ed8; }
+  footer { color: #7b8794; font-size: 14px; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>alpha-backups</h1>
+  <p class="lead">A private backup tool used by one person to copy their own files to their own Google Drive.</p>
+
+  <section>
+    <h2>What it does</h2>
+    <p>alpha-backups runs on its owner's computer. On a schedule, it uploads compressed backup copies of the owner's own files into a backup folder in the owner's Google Drive, and checks that each upload arrived intact.</p>
+  </section>
+
+  <section>
+    <h2>What it can access</h2>
+    <ul>
+      <li>Only the Google Drive files and folders that alpha-backups itself created (Google's <code>drive.file</code> permission).</li>
+      <li>It cannot see, open or change any other file in the Drive.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Who can use it</h2>
+    <p>It is not offered to the public and has no sign-up. It is used only by its owner, with their own Google account.</p>
+  </section>
+
+  <p><a href="privacy.html">Privacy policy</a></p>
+  <footer>Contact: use the support email shown on Google's sign-in screen for this app.</footer>
+</main>
+</body>
+</html>
